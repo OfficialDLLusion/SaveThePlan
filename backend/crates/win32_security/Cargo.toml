@@ -1,0 +1,13 @@
+[package]
+name = "savetheplan_security"
+version = "0.1.0"
+description = "Isolated Win32 SetWindowDisplayAffinity screen capture protection module by Studio DLLusion (.keng)"
+authors = ["DLLusion (https://www.dllusion.com) / .keng <https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg>"]
+homepage = "https://www.dllusion.com"
+license = "PolyForm-Noncommercial-1.0.0"
+repository = "https://github.com/OfficialDLLusion/SaveThePlan"
+edition = "2021"
+
+[dependencies]
+thiserror = { workspace = true }
+windows = { workspace = true, features = ["Win32_System_DataExchange"] }

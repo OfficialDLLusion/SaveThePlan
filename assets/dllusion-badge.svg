@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 32" width="380" height="32" role="img" aria-label="Studio DLLusion www.dllusion.com .keng">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="100%" stop-color="#0D1017" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="378.5" height="30.5" rx="5" fill="url(#bgGrad)" stroke="#2A3142" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="3" height="30.5" rx="1.5" fill="#FF1E2D" />
+  <text x="190" y="20.5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#D5DCE8">
+    <tspan fill="#9EA7B8">STUDIO | </tspan><tspan font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="900" fill="#FFFFFF">DLL</tspan><tspan font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="900" fill="#FF1E2D">usion</tspan><tspan fill="#E5B842"> · </tspan><tspan fill="#E4E9F2">www.dllusion.com</tspan><tspan fill="#E5B842"> · </tspan><tspan fill="#FFFFFF">.keng</tspan>
+  </text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 34" width="162" height="34" role="img" aria-label="YouTube Channel .keng">
+  <defs>
+    <linearGradient id="crimsonBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF4754" />
+      <stop offset="100%" stop-color="#D90F1E" />
+    </linearGradient>
+  </defs>
+  <polygon points="6,0.75 161.25,0.75 161.25,28 156,33.25 0.75,33.25 0.75,6" fill="#0B0D13" stroke="#2B3245" stroke-width="1.5" />
+  <rect x="0.75" y="5" width="3" height="24" rx="1" fill="url(#crimsonBar)" />
+  <text x="84" y="21.5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.7" fill="#E5E9F2">YOUTUBE <tspan fill="#FF1E2D">·</tspan> <tspan fill="#FFFFFF">.KENG</tspan></text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "identifier": "float-notes",
+  "description": "Minimal permissions of floating note windows (labels float_<note id>_<n>); plugin frames inside them have no IPC access at all",
+  "windows": ["float_*"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-minimize",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-focus",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-show"
+  ]
+}

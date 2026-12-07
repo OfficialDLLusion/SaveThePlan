@@ -1,0 +1,113 @@
+/* ============================================================================
+ * A Project by Studio DLLusion (https://www.dllusion.com)
+ * Required Notice: Copyright (c) 2026 DLLusion (https://www.dllusion.com) / .keng (https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg)
+ *
+ * Created for the free community, against corporate exploitation.
+ * Studio name "DLLusion", website "www.dllusion.com", author name ".keng"
+ * and the official YouTube channel link must remain intact and unaltered
+ * in all copies and derivative works.
+ * ============================================================================ */
+
+/* Root CSS custom properties driven by the SaveThePlan Appearance Engine */
+/* Compact native Windows 11 proportions with sharp corners and subtle surface gradients */
+
+:root {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", monospace;
+
+  /* Surface and text palette */
+  --bg-rail: #111215;
+  --bg-sidebar: #17181C;
+  --bg-primary: #1D1F24;
+  --bg-elevated: #252830;
+  --bg-input: #292C35;
+
+  --text-primary: #EBEDF2;
+  --text-secondary: #B8BDC7;
+  --text-muted: #858B98;
+  --border-subtle: #2E323C;
+
+  /* Warm gold SaveThePlan signature accent */
+  --accent: #D8B252;
+  --accent-soft: rgba(216, 178, 82, 0.16);
+  --accent-border: rgba(216, 178, 82, 0.44);
+  --accent-contrast: #121316;
+
+  --success: #4EA373;
+  --warning: #D4A24C;
+  --danger: #D4666B;
+
+  /* Surface and accent gradients */
+  --grad-topbar: linear-gradient(90deg, #111215 0%, #201D17 55%, #111215 100%);
+  --grad-rail: linear-gradient(180deg, #171614 0%, #111215 42%, #0D0E11 100%);
+  --grad-sidebar: linear-gradient(180deg, #1C1B19 0%, #17181C 38%, #131418 100%);
+  --grad-stage: radial-gradient(ellipse 85% 42% at 50% 0%, rgba(229, 184, 66, 0.065) 0%, transparent 72%), #1D1F24;
+  --grad-card: linear-gradient(180deg, #2A2D36 0%, #252830 100%);
+  --grad-column: linear-gradient(180deg, #1C1E24 0%, #17181C 100%);
+  --grad-accent: linear-gradient(135deg, #F3C650 0%, #E5B842 52%, #D1A432 100%);
+  --card-top-highlight: rgba(255, 255, 255, 0.04);
+
+  /* Resizable navigation sidebar width */
+  --sidebar-width: 256px;
+
+  /* Corner style (Sharp 0px default, Soft 6px, Round 12px) */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;
+
+  /* Compact desktop UI density tokens */
+  --density-item-py: 4px;
+  --density-item-px: 8px;
+  --density-card-pad: 9px 12px;
+  --density-stream-gap: 6px;
+  --density-header-h: 40px;
+
+  /* Custom pixel text size for entry stream and content (8px to 72px) */
+  --content-font-size: 14px;
+}
+
+:root[data-density="compact"] {
+  --density-item-py: 3px;
+  --density-item-px: 7px;
+  --density-card-pad: 6px 9px;
+  --density-stream-gap: 4px;
+  --density-header-h: 34px;
+}
+
+:root[data-density="normal"] {
+  --density-item-py: 4px;
+  --density-item-px: 8px;
+  --density-card-pad: 9px 12px;
+  --density-stream-gap: 6px;
+  --density-header-h: 40px;
+}
+
+:root[data-density="spacious"] {
+  --density-item-py: 7px;
+  --density-item-px: 11px;
+  --density-card-pad: 13px 16px;
+  --density-stream-gap: 10px;
+  --density-header-h: 46px;
+}
+
+:root[data-corners="sharp"] {
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;
+}
+
+:root[data-corners="soft"] {
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+}
+
+:root[data-corners="round"] {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+}

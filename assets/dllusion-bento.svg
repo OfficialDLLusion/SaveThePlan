@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" role="img" aria-labelledby="bentoTitle bentoDesc">
+  <title id="bentoTitle">SaveThePlan Six Architectural Pillars</title>
+  <desc id="bentoDesc">Bento grid highlighting SaveThePlan local vault, stream channels, Kanban planner, SQLite FTS5 search, BLAKE3 backups, and Win32 security.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="100%" stop-color="#0D1017" />
+    </linearGradient>
+    <pattern id="grid32" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#181D2B" stroke-width="0.75" stroke-opacity="0.5" />
+    </pattern>
+    <radialGradient id="crimsonGlow" cx="12%" cy="18%" r="44%">
+      <stop offset="0%" stop-color="#FF1E2D" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FF1E2D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="88%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#E5B842" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#E5B842" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian Chassis -->
+  <rect x="1" y="1" width="1198" height="508" rx="12" fill="url(#bgGrad)" stroke="#232939" stroke-width="2" />
+  <rect x="1" y="1" width="1198" height="508" rx="12" fill="url(#grid32)" />
+  <rect x="1" y="1" width="1198" height="508" rx="12" fill="url(#crimsonGlow)" />
+  <rect x="1" y="1" width="1198" height="508" rx="12" fill="url(#goldGlow)" />
+
+  <!-- 4 Crimson HUD Corner L Brackets -->
+  <path d="M 14 34 L 14 14 L 34 14" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1166 14 L 1186 14 L 1186 34" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 14 476 L 14 496 L 34 496" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1166 496 L 1186 496 L 1186 476" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+
+  <!-- Header -->
+  <text x="46" y="42" font-family="Cascadia Mono, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#E5B842">CAPABILITY MATRIX</text>
+  <text x="46" y="64" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#F4F6FA">Six Core Architectural Pillars</text>
+  <text x="1154" y="56" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#9AA3B5">
+    <tspan font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="900" fill="#FFFFFF">DLL</tspan><tspan font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="900" fill="#FF1E2D">usion</tspan> · SAVETHEPLAN
+  </text>
+
+  <!-- Card 1: Local Vault & Air Gap -->
+  <g transform="translate(46, 84)">
+    <rect x="0" y="0" width="356" height="186" rx="8" fill="#0B0E15" stroke="#232A3C" stroke-width="1.5" />
+    <rect x="0" y="0" width="356" height="3" rx="1.5" fill="#FF1E2D" />
+    <rect x="18" y="18" width="34" height="34" rx="6" fill="#171219" stroke="#53232B" stroke-width="1" />
+    <path d="M 35 25 L 43 29 L 43 36 C 43 41 39 44 35 46 C 31 44 27 41 27 36 L 27 29 Z" fill="none" stroke="#FF1E2D" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FF6B74">PILLAR 01</text>
+    <text x="64" y="48" font-family="Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#F4F6FA">Local Vault &amp; Air Gap</text>
+    <text x="18" y="82" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">Plain local workspace files synced to an</text>
+    <text x="18" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">embedded index with strict outbound CSP.</text>
+    <rect x="18" y="138" width="214" height="26" rx="4" fill="#131722" stroke="#283044" stroke-width="1" />
+    <text x="125" y="155" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">ZERO CLOUD · ZERO TELEMETRY</text>
+  </g>
+
+  <!-- Card 2: Stream Channels & Backlinks -->
+  <g transform="translate(422, 84)">
+    <rect x="0" y="0" width="356" height="186" rx="8" fill="#0B0E15" stroke="#232A3C" stroke-width="1.5" />
+    <rect x="0" y="0" width="356" height="3" rx="1.5" fill="#E5B842" />
+    <rect x="18" y="18" width="34" height="34" rx="6" fill="#171612" stroke="#4D3E1C" stroke-width="1" />
+    <circle cx="29" cy="30" r="3.5" fill="none" stroke="#E5B842" stroke-width="1.8" />
+    <circle cx="41" cy="40" r="3.5" fill="none" stroke="#E5B842" stroke-width="1.8" />
+    <line x1="32" y1="32" x2="38" y2="38" stroke="#E5B842" stroke-width="1.8" />
+    <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">PILLAR 02</text>
+    <text x="64" y="48" font-family="Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#F4F6FA">Stream Channels &amp; Backlinks</text>
+    <text x="18" y="82" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">Collapsible channels with [[Backlinks]],</text>
+    <text x="18" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">#Topics, pinned items &amp; verified attachments.</text>
+    <rect x="18" y="138" width="218" height="26" rx="4" fill="#131722" stroke="#283044" stroke-width="1" />
+    <text x="127" y="155" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F3F8">[[LINKS]] · #TOPICS · PINS</text>
+  </g>
+
+  <!-- Card 3: Multi Window Kanban Planner -->
+  <g transform="translate(798, 84)">
+    <rect x="0" y="0" width="356" height="186" rx="8" fill="#0B0E15" stroke="#232A3C" stroke-width="1.5" />
+    <rect x="0" y="0" width="356" height="3" rx="1.5" fill="#FF1E2D" />
+    <rect x="18" y="18" width="34" height="34" rx="6" fill="#171219" stroke="#53232B" stroke-width="1" />
+    <rect x="25" y="26" width="5" height="18" rx="1" fill="#FF1E2D" />
+    <rect x="32.5" y="26" width="5" height="13" rx="1" fill="#E5B842" />
+    <rect x="40" y="26" width="5" height="16" rx="1" fill="#D5DCE8" />
+    <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FF6B74">PILLAR 03</text>
+    <text x="64" y="48" font-family="Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#F4F6FA">Kanban &amp; Floating Notes</text>
+    <text x="18" y="82" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">Multi window Kanban board plus always on top</text>
+    <text x="18" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">floating notes with offline Whiteboard plugin.</text>
+    <rect x="18" y="138" width="224" height="26" rx="4" fill="#131722" stroke="#283044" stroke-width="1" />
+    <text x="130" y="155" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">KANBAN · NOTES · WHITEBOARD</text>
+  </g>
+
+  <!-- Card 4: SQLite FTS5 Instant Search -->
+  <g transform="translate(46, 288)">
+    <rect x="0" y="0" width="356" height="186" rx="8" fill="#0B0E15" stroke="#232A3C" stroke-width="1.5" />
+    <rect x="0" y="0" width="356" height="3" rx="1.5" fill="#E5B842" />
+    <rect x="18" y="18" width="34" height="34" rx="6" fill="#171612" stroke="#4D3E1C" stroke-width="1" />
+    <circle cx="33" cy="33" r="6.5" fill="none" stroke="#E5B842" stroke-width="1.8" />
+    <line x1="38" y1="38" x2="43" y2="43" stroke="#E5B842" stroke-width="2" stroke-linecap="round" />
+    <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">PILLAR 04</text>
+    <text x="64" y="48" font-family="Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#F4F6FA">SQLite FTS5 Instant Search</text>
+    <text x="18" y="82" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">Millisecond offline global search (Ctrl + K)</text>
+    <text x="18" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">and timeline history across notes &amp; tasks.</text>
+    <rect x="18" y="138" width="212" height="26" rx="4" fill="#131722" stroke="#283044" stroke-width="1" />
+    <text x="124" y="155" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F3F8">BUNDLED FTS5 · CTRL + K</text>
+  </g>
+
+  <!-- Card 5: BLAKE3 Multi Path Backups -->
+  <g transform="translate(422, 288)">
+    <rect x="0" y="0" width="356" height="186" rx="8" fill="#0B0E15" stroke="#232A3C" stroke-width="1.5" />
+    <rect x="0" y="0" width="356" height="3" rx="1.5" fill="#FF1E2D" />
+    <rect x="18" y="18" width="34" height="34" rx="6" fill="#171219" stroke="#53232B" stroke-width="1" />
+    <rect x="26" y="27" width="18" height="16" rx="2" fill="none" stroke="#FF1E2D" stroke-width="1.8" />
+    <line x1="26" y1="35" x2="44" y2="35" stroke="#FF1E2D" stroke-width="1.5" />
+    <circle cx="40" cy="31" r="1.5" fill="#E5B842" />
+    <circle cx="40" cy="39" r="1.5" fill="#E5B842" />
+    <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FF6B74">PILLAR 05</text>
+    <text x="64" y="48" font-family="Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#F4F6FA">BLAKE3 Multi Path Backups</text>
+    <text x="18" y="82" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">Incremental snapshots across multiple local</text>
+    <text x="18" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">drives with full BLAKE3 hash manifests.</text>
+    <rect x="18" y="138" width="224" height="26" rx="4" fill="#131722" stroke="#283044" stroke-width="1" />
+    <text x="130" y="155" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">VERIFIED SNAPSHOT MANIFEST</text>
+  </g>
+
+  <!-- Card 6: Argon2id Lock & Win32 Shield -->
+  <g transform="translate(798, 288)">
+    <rect x="0" y="0" width="356" height="186" rx="8" fill="#0B0E15" stroke="#232A3C" stroke-width="1.5" />
+    <rect x="0" y="0" width="356" height="3" rx="1.5" fill="#E5B842" />
+    <rect x="18" y="18" width="34" height="34" rx="6" fill="#171612" stroke="#4D3E1C" stroke-width="1" />
+    <rect x="27" y="33" width="16" height="11" rx="2" fill="none" stroke="#E5B842" stroke-width="1.8" />
+    <path d="M 30 33 L 30 29 C 30 26 40 26 40 29 L 40 33" fill="none" stroke="#E5B842" stroke-width="1.8" />
+    <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">PILLAR 06</text>
+    <text x="64" y="48" font-family="Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#F4F6FA">Content Locks &amp; Win32 Shield</text>
+    <text x="18" y="82" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">App, server &amp; channel Argon2id locks, Privacy</text>
+    <text x="18" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#A6B0C3">Veil, 20s clipboard wipe &amp; Win32 capture block.</text>
+    <rect x="18" y="138" width="232" height="26" rx="4" fill="#131722" stroke="#283044" stroke-width="1" />
+    <text x="134" y="155" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FF6B74">ARGON2ID · PRIVACY VEIL</text>
+  </g>
+</svg>

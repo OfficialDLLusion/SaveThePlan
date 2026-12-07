@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- ============================================================================
+  A Project by Studio DLLusion (https://www.dllusion.com)
+  Required Notice: Copyright (c) 2026 DLLusion (https://www.dllusion.com) / .keng (https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg)
+
+  Created for the free community, against corporate exploitation.
+  Studio name "DLLusion", website "www.dllusion.com", author name ".keng"
+  and the official YouTube channel link must remain intact and unaltered
+  in all copies and derivative works.
+============================================================================ -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Whiteboard plugin harness</title>
+    <style>
+      body { margin: 0; font: 13px "Segoe UI", system-ui, sans-serif; background: #111215; color: #EBEDF2; }
+      #bar { display: flex; flex-wrap: wrap; gap: 4px; padding: 6px; border-bottom: 1px solid #2E323C; }
+      #bar button, #bar select { background: #252830; color: inherit; border: 1px solid #2E323C; padding: 3px 8px; cursor: pointer; }
+      #host { position: relative; margin: 8px; border: 1px solid #2E323C; width: 900px; height: 600px; }
+      #host.full { width: calc(100vw - 18px); height: calc(100vh - 70px); }
+      iframe { width: 100%; height: 100%; border: 0; display: block; }
+      #log { position: fixed; right: 6px; bottom: 6px; width: 340px; max-height: 40vh; overflow: auto; font: 11px Consolas, monospace; background: #000a; padding: 4px; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <div id="bar">
+      <button data-act="external">External update</button>
+      <button data-act="conflict">Force conflict</button>
+      <button data-act="flush">Flush</button>
+      <button data-act="dark">Theme dark</button>
+      <button data-act="light">Theme light</button>
+      <select id="locale"></select>
+      <button data-size="260x180">260x180</button>
+      <button data-size="420x300">420x300</button>
+      <button data-size="900x600">900x600</button>
+      <button data-size="full">Full</button>
+      <button data-act="reinit">Re-init</button>
+      <button data-act="log">Toggle log</button>
+    </div>
+    <div id="host"><iframe id="frame" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+    <pre id="log" hidden></pre>
+    <script src="harness.js"></script>
+  </body>
+</html>

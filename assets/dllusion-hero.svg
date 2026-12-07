@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">SaveThePlan by Studio DLLusion and .keng</title>
+  <desc id="heroDesc">SaveThePlan offline local workspace vault, stream notes, floating notes with Whiteboard plugins, and Kanban planner by Studio DLLusion at www.dllusion.com.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="55%" stop-color="#0B0E15" />
+      <stop offset="100%" stop-color="#0D1017" />
+    </linearGradient>
+    <pattern id="grid32" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#181D2B" stroke-width="0.75" stroke-opacity="0.55" />
+    </pattern>
+    <radialGradient id="crimsonGlow" cx="18%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#FF1E2D" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FF1E2D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="82%" cy="28%" r="46%">
+      <stop offset="0%" stop-color="#E5B842" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#E5B842" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topHairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E2D" />
+      <stop offset="48%" stop-color="#E5B842" />
+      <stop offset="100%" stop-color="#1E2536" />
+    </linearGradient>
+    <linearGradient id="leatherPocket" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#583C22" />
+      <stop offset="100%" stop-color="#2E1E0F" />
+    </linearGradient>
+    <linearGradient id="goldCorner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D574" />
+      <stop offset="100%" stop-color="#B9821E" />
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10141F" />
+      <stop offset="100%" stop-color="#090B11" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="438" rx="12" fill="url(#bgGrad)" stroke="#232939" stroke-width="2" />
+  <rect x="1" y="1" width="1198" height="438" rx="12" fill="url(#grid32)" />
+  <rect x="1" y="1" width="1198" height="438" rx="12" fill="url(#crimsonGlow)" />
+  <rect x="1" y="1" width="1198" height="438" rx="12" fill="url(#goldGlow)" />
+  <rect x="36" y="1" width="1128" height="2.5" fill="url(#topHairline)" />
+
+  <path d="M 14 34 L 14 14 L 34 14" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1166 14 L 1186 14 L 1186 34" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 14 406 L 14 426 L 34 426" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1166 426 L 1186 426 L 1186 406" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+
+  <g transform="translate(46, 44)">
+    <rect x="0" y="0" width="356" height="28" rx="5" fill="#121621" stroke="#2D3447" stroke-width="1" />
+    <rect x="0" y="0" width="3" height="28" rx="1.5" fill="#FF1E2D" />
+    <circle cx="16" cy="14" r="4" fill="#FF1E2D" />
+    <text x="29" y="18.5" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#C7CEDC">STUDIO <tspan fill="#FFFFFF">DLL</tspan><tspan fill="#FF1E2D">usion</tspan> · WWW.DLLUSION.COM</text>
+
+    <!-- Stitched Leather Folder Emblem + SAVETHEPLAN -->
+    <g transform="translate(0, 50)">
+      <rect x="0" y="0" width="48" height="48" rx="11" fill="#1B130B" stroke="#6E4E2A" stroke-width="1.4" />
+      <!-- Back Folder Tab -->
+      <path d="M 7 15 A 2.5 2.5 0 0 1 9.5 12.5 H 20 L 22.5 15.5 H 39 A 2 2 0 0 1 41 17.5 V 24 H 7 Z" fill="#3B2815" stroke="#C59237" stroke-width="0.9" />
+      <!-- Peeking Note + Kanban Card -->
+      <rect x="11" y="15" width="13" height="10" rx="1.2" fill="#EDE2C8" transform="rotate(-5 17 20)" />
+      <rect x="23" y="14.5" width="15" height="10" rx="1.2" fill="#F3EAD4" transform="rotate(3 30 19)" />
+      <rect x="25" y="16.5" width="3.5" height="2.2" rx="0.5" fill="#C86D2D" />
+      <rect x="29.5" y="16.8" width="3.5" height="2.2" rx="0.5" fill="#D89B2B" />
+      <rect x="34" y="17.1" width="3.2" height="2.2" rx="0.5" fill="#5A9A47" />
+      <!-- Front Stitched Leather Pocket -->
+      <rect x="7" y="21.5" width="34" height="19.5" rx="2.5" fill="url(#leatherPocket)" stroke="#D4A043" stroke-width="1" />
+      <rect x="9.5" y="24" width="29" height="14.5" rx="1.5" fill="none" stroke="#B68332" stroke-width="0.8" stroke-dasharray="2 1.6" />
+      <polygon points="7,35 13,41 7,41" fill="url(#goldCorner)" />
+      <polygon points="41,35 35,41 41,41" fill="url(#goldCorner)" />
+      <text x="24" y="36.2" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="900" fill="#F4C45B">S</text>
+
+      <text x="62" y="36" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="2.4" fill="#F5F7FA">SAVETHEPLAN</text>
+    </g>
+
+    <text x="0" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E6E9F0">Offline Workspace Vault, Stream Notes, Floating Notes &amp; Kanban</text>
+    <text x="0" y="156" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA3B5">Built for total local ownership with zero cloud, zero telemetry &amp; zero paywalls.</text>
+
+    <g transform="translate(0, 184)">
+      <rect x="0" y="0" width="114" height="28" rx="4" fill="#131722" stroke="#2D3548" stroke-width="1" />
+      <text x="57" y="18" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E5B842">100% OFFLINE</text>
+
+      <rect x="124" y="0" width="136" height="28" rx="4" fill="#131722" stroke="#2D3548" stroke-width="1" />
+      <text x="192" y="18" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F2F4F8">RUST + TAURI V2</text>
+
+      <rect x="270" y="0" width="136" height="28" rx="4" fill="#131722" stroke="#2D3548" stroke-width="1" />
+      <text x="338" y="18" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D4DBE8">FLOATING NOTES</text>
+
+      <rect x="416" y="0" width="104" height="28" rx="4" fill="#1E1015" stroke="#5E202B" stroke-width="1" />
+      <text x="468" y="18" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF6B74">NO CORPOS</text>
+    </g>
+
+    <line x1="0" y1="238" x2="520" y2="238" stroke="#1E2434" stroke-width="1" />
+    <text x="0" y="266" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.9" fill="#B8C0D0">FOUNDED &amp; ENGINEERED BY <tspan fill="#E5B842">.KENG</tspan> · <tspan fill="#FFFFFF">WWW.DLLUSION.COM</tspan></text>
+    <text x="0" y="290" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#7E8799">Free software for everyone, never for sale or corporate exploitation.</text>
+  </g>
+
+  <g transform="translate(600, 36)">
+    <rect x="0" y="0" width="552" height="328" rx="8" fill="url(#panelBg)" stroke="#293145" stroke-width="1.5" />
+    <rect x="1" y="1" width="550" height="30" rx="7" fill="#131824" />
+    <line x1="1" y1="31" x2="551" y2="31" stroke="#242B3D" stroke-width="1" />
+    <rect x="11" y="8" width="16" height="15" rx="3.5" fill="#3B2815" stroke="#D4A043" stroke-width="1" />
+    <text x="19" y="19.5" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="9.5" font-weight="900" fill="#F4C45B">S</text>
+    <text x="35" y="20" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#D2D8E4">SAVETHEPLAN · LOCAL VAULT</text>
+    <rect x="366" y="7" width="70" height="18" rx="4" fill="#151C2B" stroke="#2D3954" stroke-width="1" />
+    <text x="401" y="19" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#E5B842">NOTES</text>
+    <rect x="444" y="7" width="96" height="18" rx="4" fill="#16221C" stroke="#24533C" stroke-width="1" />
+    <text x="492" y="19" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#4ADE80">AIR GAP ACTIVE</text>
+
+    <rect x="1" y="32" width="44" height="295" fill="#0B0E14" />
+    <line x1="45" y1="32" x2="45" y2="327" stroke="#1E2434" stroke-width="1" />
+    <rect x="9" y="44" width="28" height="28" rx="5" fill="#E5B842" />
+    <text x="23" y="62" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="11" font-weight="900" fill="#0B0D12">SP</text>
+    <rect x="9" y="82" width="28" height="28" rx="5" fill="#161C28" stroke="#2C354A" stroke-width="1" />
+    <text x="23" y="100" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="10" font-weight="700" fill="#A9B3C7">VR</text>
+    <rect x="9" y="120" width="28" height="28" rx="5" fill="#161C28" stroke="#2C354A" stroke-width="1" />
+    <text x="23" y="138" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="10" font-weight="700" fill="#A9B3C7">PL</text>
+    <rect x="9" y="286" width="28" height="28" rx="5" fill="#131722" stroke="#30384D" stroke-width="1" />
+    <text x="23" y="304" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="14" font-weight="700" fill="#E5B842">+</text>
+
+    <rect x="46" y="32" width="214" height="295" fill="#0D1119" />
+    <line x1="260" y1="32" x2="260" y2="327" stroke="#1E2434" stroke-width="1" />
+    <text x="58" y="52" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E5B842">#CORE VAULT</text>
+    <rect x="194" y="41" width="54" height="16" rx="3" fill="#181F2E" />
+    <text x="221" y="52" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="8" font-weight="700" fill="#9AA4B8">STREAM</text>
+
+    <rect x="56" y="66" width="194" height="96" rx="5" fill="#131824" stroke="#273044" stroke-width="1" />
+    <rect x="56" y="66" width="3" height="96" rx="1.5" fill="#E5B842" />
+    <text x="68" y="84" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#8C96AA">ENTRY · PINNED</text>
+    <text x="68" y="102" font-family="Segoe UI, Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#F0F3F8">Floating Whiteboard Note</text>
+    <text x="68" y="120" font-family="Cascadia Mono, Consolas, monospace" font-size="9" fill="#E5B842">[[Floating Notes]]</text>
+    <text x="68" y="136" font-family="Cascadia Mono, Consolas, monospace" font-size="9" fill="#FF6B74">#Whiteboard #LocalFirst</text>
+    <rect x="68" y="143" width="64" height="12" rx="2" fill="#1B2232" />
+    <text x="100" y="152" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" font-weight="700" fill="#A9B4C9">BLAKE3 OK</text>
+
+    <rect x="56" y="172" width="194" height="88" rx="5" fill="#121722" stroke="#252D40" stroke-width="1" />
+    <rect x="56" y="172" width="3" height="88" rx="1.5" fill="#FF1E2D" />
+    <text x="68" y="190" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#8C96AA">NOTE · CONTENT LOCKS</text>
+    <text x="68" y="208" font-family="Segoe UI, Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#F0F3F8">Channel Argon2id Locks</text>
+    <text x="68" y="226" font-family="Cascadia Mono, Consolas, monospace" font-size="9" fill="#E5B842">[[Signing Audit]]</text>
+    <text x="68" y="242" font-family="Cascadia Mono, Consolas, monospace" font-size="9" fill="#FF6B74">#Snapshots #ZeroCloud</text>
+
+    <rect x="56" y="272" width="194" height="44" rx="5" fill="#0B0E15" stroke="#283146" stroke-width="1" />
+    <text x="68" y="297" font-family="Cascadia Mono, Consolas, monospace" font-size="9" fill="#6F798F">Write note with [[links]]</text>
+    <rect x="218" y="284" width="24" height="20" rx="3" fill="#FF1E2D" />
+    <text x="230" y="297" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9" font-weight="800" fill="#FFFFFF">GO</text>
+
+    <rect x="261" y="32" width="290" height="295" fill="#0A0D13" />
+    <text x="274" y="52" font-family="Cascadia Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#E8ECF4">KANBAN BOARD</text>
+    <text x="538" y="52" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" fill="#8C96AA">REAL TIME SYNC</text>
+
+    <rect x="272" y="66" width="84" height="248" rx="5" fill="#10141F" stroke="#212838" stroke-width="1" />
+    <text x="280" y="83" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#9AA4B8">PLANNED</text>
+    <rect x="278" y="94" width="72" height="52" rx="4" fill="#151B29" stroke="#2B3449" stroke-width="1" />
+    <rect x="278" y="94" width="72" height="2.5" rx="1" fill="#E5B842" />
+    <text x="284" y="112" font-family="Segoe UI, Roboto, sans-serif" font-size="8.5" font-weight="700" fill="#EAEEF6">FTS5 Query</text>
+    <text x="284" y="126" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" fill="#8C96AA">HIGH · SQLITE</text>
+    <rect x="278" y="154" width="72" height="48" rx="4" fill="#151B29" stroke="#2B3449" stroke-width="1" />
+    <text x="284" y="172" font-family="Segoe UI, Roboto, sans-serif" font-size="8.5" font-weight="700" fill="#EAEEF6">34 Dark OLED</text>
+    <text x="284" y="186" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" fill="#8C96AA">NORMAL · UI</text>
+
+    <rect x="364" y="66" width="84" height="248" rx="5" fill="#10141F" stroke="#212838" stroke-width="1" />
+    <text x="372" y="83" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#FF6B74">ACTIVE</text>
+    <rect x="370" y="94" width="72" height="56" rx="4" fill="#171C2B" stroke="#5A242E" stroke-width="1" />
+    <rect x="370" y="94" width="72" height="2.5" rx="1" fill="#FF1E2D" />
+    <text x="376" y="112" font-family="Segoe UI, Roboto, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">Whiteboard</text>
+    <text x="376" y="126" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" fill="#FF858C">URGENT · NOTE</text>
+    <rect x="370" y="158" width="72" height="50" rx="4" fill="#151B29" stroke="#2B3449" stroke-width="1" />
+    <text x="376" y="176" font-family="Segoe UI, Roboto, sans-serif" font-size="8.5" font-weight="700" fill="#EAEEF6">Content Lock</text>
+    <text x="376" y="190" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" fill="#8C96AA">HIGH · AUTH</text>
+
+    <rect x="456" y="66" width="84" height="248" rx="5" fill="#10141F" stroke="#212838" stroke-width="1" />
+    <text x="464" y="83" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" font-weight="700" fill="#4ADE80">DONE</text>
+    <rect x="462" y="94" width="72" height="52" rx="4" fill="#151B29" stroke="#244736" stroke-width="1" />
+    <rect x="462" y="94" width="72" height="2.5" rx="1" fill="#34D399" />
+    <text x="468" y="112" font-family="Segoe UI, Roboto, sans-serif" font-size="8.5" font-weight="700" fill="#EAEEF6">BLAKE3 Hash</text>
+    <text x="468" y="126" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" fill="#4ADE80">DONE · CORE</text>
+    <rect x="462" y="154" width="72" height="48" rx="4" fill="#151B29" stroke="#244736" stroke-width="1" />
+    <text x="468" y="172" font-family="Segoe UI, Roboto, sans-serif" font-size="8.5" font-weight="700" fill="#EAEEF6">Local Vault</text>
+    <text x="468" y="186" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" fill="#4ADE80">DONE · DISK</text>
+  </g>
+
+  <rect x="2" y="388" width="1196" height="50" rx="10" fill="#07090D" />
+  <line x1="2" y1="388" x2="1198" y2="388" stroke="#1E2434" stroke-width="1" />
+  <text x="46" y="418" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#C4CBD9">OFFICIAL STUDIO RELEASE · <tspan fill="#FFFFFF">DLL</tspan><tspan fill="#FF1E2D">usion</tspan> · WWW.DLLUSION.COM · FOUNDED BY <tspan fill="#E5B842">.KENG</tspan></text>
+  <text x="1154" y="418" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#8C95A6">POLYFORM NONCOMMERCIAL 1.0.0</text>
+</svg>

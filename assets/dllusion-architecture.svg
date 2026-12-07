@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="archTitle archDesc">
+  <title id="archTitle">SaveThePlan Technical Architecture Blueprint</title>
+  <desc id="archDesc">Five layer air gapped architecture from React 19 UI through Typed Tauri v2 IPC, Rust Domain Core, SQLite FTS5 Index, and Local Vault with BLAKE3 Snapshots.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080C" />
+      <stop offset="100%" stop-color="#0D1017" />
+    </linearGradient>
+    <pattern id="grid32" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#181D2B" stroke-width="0.75" stroke-opacity="0.5" />
+    </pattern>
+    <radialGradient id="crimsonGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FF1E2D" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FF1E2D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian Chassis -->
+  <rect x="1" y="1" width="1198" height="298" rx="12" fill="url(#bgGrad)" stroke="#232939" stroke-width="2" />
+  <rect x="1" y="1" width="1198" height="298" rx="12" fill="url(#grid32)" />
+  <rect x="1" y="1" width="1198" height="298" rx="12" fill="url(#crimsonGlow)" />
+
+  <!-- 4 Crimson HUD Corner L Brackets -->
+  <path d="M 14 34 L 14 14 L 34 14" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1166 14 L 1186 14 L 1186 34" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 14 266 L 14 286 L 34 286" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+  <path d="M 1166 286 L 1186 286 L 1186 266" fill="none" stroke="#FF1E2D" stroke-width="2" stroke-linecap="square" />
+
+  <!-- Header -->
+  <text x="46" y="42" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#E5B842">SYSTEM TOPOLOGY · DATA FLOW</text>
+  <text x="1154" y="42" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#9AA3B5">
+    <tspan font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="900" fill="#FFFFFF">DLL</tspan><tspan font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="900" fill="#FF1E2D">usion</tspan> · WWW.DLLUSION.COM
+  </text>
+
+  <!-- Crimson Dashed Air Gap Perimeter -->
+  <rect x="36" y="68" width="1128" height="202" rx="8" fill="#090B11" fill-opacity="0.72" stroke="#FF1E2D" stroke-width="1.5" stroke-dasharray="7 5" />
+  <rect x="352" y="56" width="496" height="24" rx="4" fill="#180D11" stroke="#FF1E2D" stroke-width="1" />
+  <text x="600" y="72" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#FF6B74">STRICT OFFLINE AIR GAP · ZERO CLOUD · ZERO TELEMETRY</text>
+
+  <!-- Node 1: React 19 UI -->
+  <g transform="translate(56, 104)">
+    <rect x="0" y="0" width="188" height="138" rx="7" fill="#0E121B" stroke="#2D3549" stroke-width="1.5" />
+    <rect x="0" y="0" width="188" height="3" rx="1.5" fill="#E5B842" />
+    <text x="14" y="24" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#E5B842">LAYER 01</text>
+    <text x="14" y="46" font-family="Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800" fill="#F4F6FA">React 19 UI</text>
+    <line x1="14" y1="58" x2="174" y2="58" stroke="#1E2536" stroke-width="1" />
+    <text x="14" y="78" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Zustand Stores</text>
+    <text x="14" y="96" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Stream &amp; Kanban</text>
+    <text x="14" y="114" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Strict CSP Sandbox</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="246" y1="173" x2="273" y2="173" stroke="#FF1E2D" stroke-width="2" />
+  <polygon points="279,173 271,168 271,178" fill="#FF1E2D" />
+
+  <!-- Node 2: Typed Tauri v2 IPC -->
+  <g transform="translate(281, 104)">
+    <rect x="0" y="0" width="188" height="138" rx="7" fill="#0E121B" stroke="#2D3549" stroke-width="1.5" />
+    <rect x="0" y="0" width="188" height="3" rx="1.5" fill="#FF1E2D" />
+    <text x="14" y="24" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FF6B74">LAYER 02</text>
+    <text x="14" y="46" font-family="Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800" fill="#F4F6FA">Typed Tauri v2 IPC</text>
+    <line x1="14" y1="58" x2="174" y2="58" stroke="#1E2536" stroke-width="1" />
+    <text x="14" y="78" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Invoke Commands</text>
+    <text x="14" y="96" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Payload Validation</text>
+    <text x="14" y="114" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Capability Fence</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="471" y1="173" x2="498" y2="173" stroke="#E5B842" stroke-width="2" />
+  <polygon points="504,173 496,168 496,178" fill="#E5B842" />
+
+  <!-- Node 3: Rust Domain Core -->
+  <g transform="translate(506, 104)">
+    <rect x="0" y="0" width="188" height="138" rx="7" fill="#0E121B" stroke="#2D3549" stroke-width="1.5" />
+    <rect x="0" y="0" width="188" height="3" rx="1.5" fill="#E5B842" />
+    <text x="14" y="24" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#E5B842">LAYER 03</text>
+    <text x="14" y="46" font-family="Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800" fill="#F4F6FA">Rust Domain Core</text>
+    <line x1="14" y1="58" x2="174" y2="58" stroke="#1E2536" stroke-width="1" />
+    <text x="14" y="78" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Vault State Engine</text>
+    <text x="14" y="96" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Argon2id Gate</text>
+    <text x="14" y="114" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Win32 Display Shield</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="696" y1="173" x2="723" y2="173" stroke="#FF1E2D" stroke-width="2" />
+  <polygon points="729,173 721,168 721,178" fill="#FF1E2D" />
+
+  <!-- Node 4: SQLite FTS5 Index -->
+  <g transform="translate(731, 104)">
+    <rect x="0" y="0" width="188" height="138" rx="7" fill="#0E121B" stroke="#2D3549" stroke-width="1.5" />
+    <rect x="0" y="0" width="188" height="3" rx="1.5" fill="#FF1E2D" />
+    <text x="14" y="24" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FF6B74">LAYER 04</text>
+    <text x="14" y="46" font-family="Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="800" fill="#F4F6FA">SQLite FTS5 Index</text>
+    <line x1="14" y1="58" x2="174" y2="58" stroke="#1E2536" stroke-width="1" />
+    <text x="14" y="78" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Bundled Full Text</text>
+    <text x="14" y="96" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Instant Ctrl + K</text>
+    <text x="14" y="114" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Timeline Sync</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="921" y1="173" x2="948" y2="173" stroke="#E5B842" stroke-width="2" />
+  <polygon points="954,173 946,168 946,178" fill="#E5B842" />
+
+  <!-- Node 5: Local Vault & BLAKE3 Snapshots -->
+  <g transform="translate(956, 104)">
+    <rect x="0" y="0" width="188" height="138" rx="7" fill="#0E121B" stroke="#2D3549" stroke-width="1.5" />
+    <rect x="0" y="0" width="188" height="3" rx="1.5" fill="#E5B842" />
+    <text x="14" y="24" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#E5B842">LAYER 05</text>
+    <text x="14" y="45" font-family="Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#F4F6FA">Local Vault &amp; BLAKE3</text>
+    <line x1="14" y1="58" x2="174" y2="58" stroke="#1E2536" stroke-width="1" />
+    <text x="14" y="78" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Atomic Local Files</text>
+    <text x="14" y="96" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Multi Path Snapshots</text>
+    <text x="14" y="114" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A5AFC2">Manifest Verification</text>
+  </g>
+</svg>

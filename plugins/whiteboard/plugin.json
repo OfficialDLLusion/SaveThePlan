@@ -1,0 +1,46 @@
+{
+  "id": "whiteboard",
+  "name": "Whiteboard",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minAppVersion": "1.3.0",
+  "author": "Studio DLLusion (https://www.dllusion.com) / .keng",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": {
+    "en": "Infinite whiteboard with sticky notes, shapes, connectors, pen and frames for floating notes.",
+    "de": "Unendliches Whiteboard mit Haftnotizen, Formen, Verbindern, Stift und Rahmen für schwebende Notizen.",
+    "es": "Pizarra infinita con notas adhesivas, formas, conectores, lápiz y marcos para notas flotantes.",
+    "fr": "Tableau blanc infini avec notes adhésives, formes, connecteurs, stylo et cadres pour les notes flottantes.",
+    "it": "Lavagna infinita con foglietti, forme, connettori, penna e cornici per le note fluttuanti.",
+    "pt": "Quadro branco infinito com notas adesivas, formas, conectores, caneta e molduras para notas flutuantes.",
+    "nl": "Oneindig whiteboard met plakbriefjes, vormen, verbindingen, pen en frames voor zwevende notities.",
+    "pl": "Nieskończona tablica z karteczkami, kształtami, łącznikami, piórem i ramkami dla pływających notatek.",
+    "tr": "Yüzen notlar için yapışkan notlar, şekiller, bağlayıcılar, kalem ve çerçeveler içeren sonsuz beyaz tahta.",
+    "ru": "Бесконечная доска со стикерами, фигурами, соединителями, пером и рамками для плавающих заметок.",
+    "ja": "付箋、図形、コネクタ、ペン、フレームを備えたフローティングメモ用の無限ホワイトボード。",
+    "zh": "适用于浮动便签的无限白板，支持便利贴、形状、连接线、画笔和框架。"
+  },
+  "entry": "index.html",
+  "contributes": {
+    "floatNoteViews": [
+      {
+        "id": "board",
+        "icon": "board",
+        "title": {
+          "en": "Whiteboard",
+          "de": "Whiteboard",
+          "es": "Pizarra",
+          "fr": "Tableau blanc",
+          "it": "Lavagna",
+          "pt": "Quadro branco",
+          "nl": "Whiteboard",
+          "pl": "Tablica",
+          "tr": "Beyaz tahta",
+          "ru": "Доска",
+          "ja": "ホワイトボード",
+          "zh": "白板"
+        }
+      }
+    ]
+  }
+}

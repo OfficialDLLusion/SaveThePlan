@@ -1,0 +1,19 @@
+[package]
+name = "savetheplan_sentinel"
+version = "0.1.0"
+description = "Writes synthetic decoy files imitating an autonomous AI agent workspace; no process, pipe or model ever runs · Studio DLLusion (.keng)"
+authors = ["DLLusion (https://www.dllusion.com) / .keng <https://www.youtube.com/channel/UC4IqXVd9iyJKWGw0u-aQWBg>"]
+homepage = "https://www.dllusion.com"
+license = "PolyForm-Noncommercial-1.0.0"
+repository = "https://github.com/OfficialDLLusion/SaveThePlan"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+rusqlite = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+blake3 = { workspace = true }
+fastrand = { workspace = true }

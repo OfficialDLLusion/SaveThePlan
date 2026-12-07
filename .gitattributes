@@ -1,0 +1,33 @@
+# Auto-detect text files and normalize repository line endings to LF
+* text=auto eol=lf
+
+# Source, config, schema, and vector assets
+*.rs     text eol=lf
+*.toml   text eol=lf
+*.lock   text eol=lf
+*.ts     text eol=lf
+*.tsx    text eol=lf
+*.js     text eol=lf
+*.mjs    text eol=lf
+*.cjs    text eol=lf
+*.json   text eol=lf
+*.css    text eol=lf
+*.html   text eol=lf
+*.sql    text eol=lf
+*.md     text eol=lf
+*.svg    text eol=lf
+*.nsi    text eol=lf
+
+# Windows batch scripts require CRLF
+*.bat    text eol=crlf
+*.cmd    text eol=crlf
+
+# Binary icon and media assets
+*.exe    binary
+*.png    binary
+*.ico    binary
+*.jpg    binary
+*.jpeg   binary
+*.webp   binary
+*.woff   binary
+*.woff2  binary

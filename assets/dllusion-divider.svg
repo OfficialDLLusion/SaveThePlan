@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="1200" height="26" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1017" stop-opacity="0" />
+      <stop offset="24%" stop-color="#283044" />
+      <stop offset="46%" stop-color="#FF1E2D" />
+      <stop offset="50%" stop-color="#E5B842" />
+      <stop offset="54%" stop-color="#FF1E2D" />
+      <stop offset="76%" stop-color="#283044" />
+      <stop offset="100%" stop-color="#0D1017" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="dotGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF1E2D" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FF1E2D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="url(#ruleGrad)" stroke-width="1.5" />
+  <circle cx="600" cy="13" r="11" fill="url(#dotGlow)" />
+  <polygon points="600,3 610,13 600,23 590,13" fill="#0A0C12" stroke="#E5B842" stroke-width="1.4" />
+  <circle cx="600" cy="13" r="3" fill="#FF1E2D" />
+</svg>
